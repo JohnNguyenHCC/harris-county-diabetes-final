@@ -1,0 +1,10 @@
+{
+  "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_gaz_tracts_48.txt",
+  "retrieved_utc": "2026-10-16T01:54:31.237692+00:00",
+  "sha256": "80ad2bb4622586092f29355d8a949d3f3b78b5667a456fe83ee4be8c37396f02",
+  "purpose": "Independent 2020 geographic ID reference only, not population validation.",
+  "earlier_failure": {
+    "url": "https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for=tract:*&in=state:48%20county:201",
+    "result": "HTTP 200 HTML Missing Key page, not usable JSON. No API key available. Switched to public Gazetteer."
+  }
+}

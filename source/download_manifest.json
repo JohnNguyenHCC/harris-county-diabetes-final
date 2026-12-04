@@ -1,0 +1,34 @@
+{
+  "retrieved_utc": "2026-10-16T01:29:32.979455+00:00",
+  "filter": "countyfips='48201'",
+  "downloads": [
+    {
+      "dataset_id": "yjkw-uj5s",
+      "filename": "harris_tracts_raw.csv",
+      "url": "https://data.cdc.gov/resource/yjkw-uj5s.csv?%24where=countyfips%3D%2748201%27&%24order=tractfips&%24limit=50000",
+      "count_url": "https://data.cdc.gov/resource/yjkw-uj5s.json?%24select=count%28%2A%29+AS+n&%24where=countyfips%3D%2748201%27",
+      "metadata_url": "https://data.cdc.gov/api/views/yjkw-uj5s.json",
+      "metadata_filename": "harris_tracts_metadata.json",
+      "row_count": 1110,
+      "column_count": 88,
+      "byte_count": 913271,
+      "sha256": "0f02a14297aa4f4a19644afd7ac24edf444a317466084acce51304181374a9ca",
+      "metadata_sha256": "0ac6aa53ade06f3c43275a2c6028e46503808f86857cb12779b89e0366a8b3ad",
+      "etag": "W/\"aG90ZWwuNDg3NDFfNl8xODNKTlJBdFdvbXFKV2hUWlJ3bTJfcjFpdm9aM3c---gziruetIHX6FQImrEIiXyJbDpapSYFw--gzip--gzip\""
+    },
+    {
+      "dataset_id": "i46a-9kgh",
+      "filename": "harris_county_comparator_raw.csv",
+      "url": "https://data.cdc.gov/resource/i46a-9kgh.csv?%24where=countyfips%3D%2748201%27&%24order=countyfips&%24limit=50000",
+      "count_url": "https://data.cdc.gov/resource/i46a-9kgh.json?%24select=count%28%2A%29+AS+n&%24where=countyfips%3D%2748201%27",
+      "metadata_url": "https://data.cdc.gov/api/views/i46a-9kgh.json",
+      "metadata_filename": "harris_county_comparator_metadata.json",
+      "row_count": 1,
+      "column_count": 167,
+      "byte_count": 4771,
+      "sha256": "9afcad4e7beb8280a42302d98bc9c9e39f1970f987724077c4f8964948c04d2f",
+      "metadata_sha256": "e1b208a501f52348d2f28cc8c767e6bd20b944a3c21608a73b5c678e8184c9bf",
+      "etag": "W/\"aG90ZWwuNDg3NDNfN18yNDdoZ0xwS3Y2MnlxeDlYMVRTOWdLMVVuUnotcXc---gziq330__lcp-Y3V3fDKnVvJkhKdhIg--gzip--gzip\""
+    }
+  ]
+}
